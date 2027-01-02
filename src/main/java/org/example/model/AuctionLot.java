@@ -24,7 +24,6 @@ public class AuctionLot {
         return id;
     }
 
-
     public int getYear() {
         return year;
     }
